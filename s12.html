@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -32,9 +33,11 @@
       <a href="s15.html">Acceptance</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
+      <div class="reject-msg" id="cr-rejected" role="status"><span class="tick" aria-hidden="true">&#10005;</span><span>You rejected change request CR-002<small>No extra cost is added. PR-001 keeps its scope and its end date, 15 Nov 2027.</small></span></div>
       <div class="notice" role="status">T-010 Build tour search page was completed</div>
       <h1>Project progress and messages</h1>
       <p class="lead">See how PR-001 is going, talk to your project manager and request changes.</p>
@@ -47,10 +50,10 @@
             </div>
           </div>
           <div class="progress-head"><span class="label">Overall progress</span><strong>35%</strong></div>
-          <div class="progress progress-big"><span style="width:35%"></span></div>
-          <div class="table-wrap" style="margin-top:20px">
+          <div class="progress progress-big"><span class="w-35"></span></div>
+          <div class="table-wrap mt-20">
             <table class="table">
-              <thead><tr><th>Milestone</th><th>Due date</th><th>Status</th></tr></thead>
+              <thead><tr><th scope="col">Milestone</th><th scope="col">Due date</th><th scope="col">Status</th></tr></thead>
               <tbody>
                 <tr><td><strong>M1</strong> Requirements signed off</td><td>6 Aug 2027</td><td><span class="pill pill-green">Done</span></td></tr>
                 <tr><td><strong>M2</strong> Booking module</td><td>10 Sep 2027</td><td><span class="pill pill-blue">In progress</span></td></tr>

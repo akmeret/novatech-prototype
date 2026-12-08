@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -32,6 +33,7 @@
       <a href="s15.html">Acceptance</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
@@ -39,13 +41,13 @@
       <h1>Review the proposal</h1>
       <p class="lead">Check the cost, schedule and terms, then approve or reject the proposal.</p>
       <div class="stack">
-        <div class="card"><ol class="steps" aria-label="Request progress">
+        <div class="card"><div role="group" aria-label="Request progress"><ol class="steps">
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Submitted<span class="sr"> (done)</span></span></li>
   <li class="current" aria-current="step"><span class="dot" aria-hidden="true">2</span><span class="step-label">Proposal sent</span></li>
   <li><span class="dot" aria-hidden="true">3</span><span class="step-label">Approved</span></li>
   <li><span class="dot" aria-hidden="true">4</span><span class="step-label">Paid</span></li>
   <li><span class="dot" aria-hidden="true">5</span><span class="step-label">Project created</span></li>
-</ol></div>
+</ol></div></div>
         <div class="card">
           <div class="card-head">
             <div>
@@ -63,10 +65,10 @@
             <dt>Balance</dt><dd>RM45,500, paid on acceptance</dd>
             <dt>Changes</dt><dd>Changes with extra cost need your approval</dd>
           </dl>
-          <div class="alert" style="margin-top:20px">If you do not reply by 19 Jul 2027, the request is cancelled automatically.</div>
+          <div class="alert mt-20">If you do not reply by 19 Jul 2027, the request is cancelled automatically.</div>
           <div class="actions">
             <a class="btn btn-primary" href="s07.html">Approve proposal</a>
-            <a class="btn btn-reject" href="s04.html">Reject</a>
+            <a class="btn btn-reject" href="s04.html#proposal-rejected">Reject</a>
           </div>
         </div>
       </div>

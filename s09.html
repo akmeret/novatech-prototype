@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -32,6 +33,7 @@
       <a href="s15.html">Acceptance</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
@@ -39,17 +41,17 @@
       <h1>Your project is confirmed</h1>
       <p class="lead">Your request is now a project. Follow its progress in My project.</p>
       <div class="stack">
-        <div class="card"><ol class="steps" aria-label="Request progress">
+        <div class="card"><div role="group" aria-label="Request progress"><ol class="steps">
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Submitted<span class="sr"> (done)</span></span></li>
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Proposal sent<span class="sr"> (done)</span></span></li>
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Approved<span class="sr"> (done)</span></span></li>
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Paid<span class="sr"> (done)</span></span></li>
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Project created<span class="sr"> (done)</span></span></li>
-</ol></div>
+</ol></div></div>
         <div class="card">
           <p class="kicker">Project number</p>
           <p class="big-id">PR-001</p>
-          <p style="font-size:17px;font-weight:600;margin-bottom:20px">Travel booking web portal</p>
+          <p class="project-name">Travel booking web portal</p>
           <dl class="dl">
             <dt>Start date</dt><dd>26 Jul 2027</dd>
             <dt>Planned end</dt><dd>15 Nov 2027</dd>

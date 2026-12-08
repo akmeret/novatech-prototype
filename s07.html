@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -32,19 +33,20 @@
       <a href="s15.html">Acceptance</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
       <h1>Make the initial payment</h1>
       <p class="lead">Transfer the initial payment to NovaTech, then enter the transfer details.</p>
       <div class="stack">
-        <div class="card"><ol class="steps" aria-label="Request progress">
+        <div class="card"><div role="group" aria-label="Request progress"><ol class="steps">
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Submitted<span class="sr"> (done)</span></span></li>
   <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Proposal sent<span class="sr"> (done)</span></span></li>
   <li class="current" aria-current="step"><span class="dot" aria-hidden="true">3</span><span class="step-label">Approved</span></li>
   <li><span class="dot" aria-hidden="true">4</span><span class="step-label">Paid</span></li>
   <li><span class="dot" aria-hidden="true">5</span><span class="step-label">Project created</span></li>
-</ol></div>
+</ol></div></div>
         <div class="grid-2">
           <div class="card">
             <p class="kicker">Amount due</p>
@@ -69,7 +71,7 @@
         </div>
         <div>
           <p class="info-line">Your project starts after our finance officer confirms the transfer.</p>
-          <div class="actions" style="margin-top:16px"><a class="btn btn-primary" href="s08.html">Submit payment details</a></div>
+          <div class="actions mt-16"><a class="btn btn-primary" href="s08.html">Submit payment details</a></div>
         </div>
       </div>
     </div>

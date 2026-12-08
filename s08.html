@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -29,6 +30,7 @@
       <a href="s18.html">Supplier payments</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
@@ -40,7 +42,7 @@
           <h2>Client payments</h2>
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th>Client</th><th>Payment</th><th>Received</th><th>Reference</th><th class="num">Amount</th><th>Status</th></tr></thead>
+              <thead><tr><th scope="col">Client</th><th scope="col">Payment</th><th scope="col">Received</th><th scope="col">Reference</th><th scope="col" class="num">Amount</th><th scope="col">Status</th></tr></thead>
               <tbody>
                 <tr><td>Seri Travel Sdn Bhd</td><td>REQ-002 initial payment</td><td class="nowrap">15 Jul 2027</td><td class="nowrap">MBB-150727-0098</td><td class="num">RM19,500</td><td><span class="pill pill-amber">Waiting for check</span></td></tr>
                 <tr><td>Harmoni Dental Clinic</td><td>Balance on acceptance</td><td class="nowrap">2 Jul 2027</td><td class="nowrap">CIMB-020727-0215</td><td class="num">RM8,400</td><td><span class="pill pill-green">Paid</span></td></tr>
@@ -60,7 +62,7 @@
           </dl>
           <hr class="divider">
           <label class="check"><input type="checkbox" checked> <span>Amount and reference match the bank statement</span></label>
-          <p class="info-line" style="margin-top:12px">Confirming creates project PR-001.</p>
+          <p class="info-line mt-12">Confirming creates project PR-001.</p>
           <div class="actions"><a class="btn btn-primary" href="s09.html">Confirm transfer and create project</a></div>
         </div>
       </div>

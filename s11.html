@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -29,6 +30,7 @@
       <a class="active" href="s11.html" aria-current="page">My tasks</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
@@ -40,13 +42,13 @@
           <h2>Assigned to me</h2>
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th>Task</th><th>Project</th><th>Due</th><th>Progress</th><th>Status</th></tr></thead>
+              <thead><tr><th scope="col">Task</th><th scope="col">Project</th><th scope="col">Due</th><th scope="col">Progress</th><th scope="col">Status</th></tr></thead>
               <tbody>
                 <tr><td><strong>T-010</strong> Build tour search page</td><td>PR-001</td><td>13 Aug 2027</td>
-                    <td><div class="progress-cell"><div class="progress"><span style="width:60%"></span></div><b>60%</b></div></td>
+                    <td><div class="progress-cell"><div class="progress"><span class="w-60"></span></div><b>60%</b></div></td>
                     <td><span class="pill pill-blue">In progress</span></td></tr>
                 <tr><td><strong>T-012</strong> Deposit payment page</td><td>PR-001</td><td>24 Sep 2027</td>
-                    <td><div class="progress-cell"><div class="progress"><span style="width:0%"></span></div><b>0%</b></div></td>
+                    <td><div class="progress-cell"><div class="progress"><span class="w-0"></span></div><b>0%</b></div></td>
                     <td><span class="pill pill-grey">Not started</span></td></tr>
               </tbody>
             </table>

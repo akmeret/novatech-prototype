@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -29,6 +30,7 @@
       <a class="active" href="s19.html" aria-current="page">Statements</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
@@ -46,7 +48,7 @@
         </div>
         <div class="table-wrap">
           <table class="table">
-            <thead><tr><th>Service</th><th class="num">Quantity</th><th class="num">Rate</th><th class="num">Amount</th></tr></thead>
+            <thead><tr><th scope="col">Service</th><th scope="col" class="num">Quantity</th><th scope="col" class="num">Rate</th><th scope="col" class="num">Amount</th></tr></thead>
             <tbody>
               <tr><td>Cloud server</td><td class="num">3 servers</td><td class="num">RM1,200</td><td class="num">RM3,600</td></tr>
               <tr><td>Backup storage</td><td class="num">2 TB</td><td class="num">RM150</td><td class="num">RM300</td></tr>
@@ -54,7 +56,7 @@
             </tbody>
           </table>
         </div>
-        <p style="margin-top:16px"><strong>Payment by 15 Jul 2027</strong> <span class="info-line">to the bank account in your registration.</span></p>
+        <p class="mt-16"><strong>Payment by 15 Jul 2027</strong> <span class="info-line">to the bank account in your registration.</span></p>
         <div class="actions"><a class="btn btn-primary" href="#done">Download statement (PDF)</a></div>
       </div>
     </div>

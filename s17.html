@@ -13,6 +13,7 @@
 <body>
 <div class="app">
   <aside class="sidebar">
+   <div class="sidebar-inner">
     <div class="brand">
       <span class="brand-name">NovaTech</span>
       <span class="brand-sub">Project Management</span>
@@ -28,6 +29,7 @@
       <a class="active" href="s17.html" aria-current="page">Supplier approvals</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
+   </div>
   </aside>
   <main class="main">
     <div class="content">
@@ -40,9 +42,9 @@
           <h2>Supplier registrations</h2>
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th>ID</th><th>Company</th><th>Service</th><th>Registered</th><th>Status</th></tr></thead>
+              <thead><tr><th scope="col">ID</th><th scope="col">Company</th><th scope="col">Service</th><th scope="col">Registered</th><th scope="col">Status</th></tr></thead>
               <tbody>
-                <tr><td class="id">S-005</td><td>CloudHost Asia Sdn Bhd</td><td>Cloud hosting</td><td>28 May 2027</td><td><span class="pill pill-amber">Pending review</span></td></tr>
+                <tr><td class="id">S-005</td><td>CloudHost Asia Sdn Bhd</td><td>Cloud hosting</td><td>28 May 2027</td><td><span class="if-normal"><span class="pill pill-amber">Pending review</span></span><span class="if-rejected"><span class="pill pill-red">Rejected</span></span></td></tr>
                 <tr><td class="id">S-004</td><td>PixelCraft Studio</td><td>UI design</td><td>12 May 2027</td><td><span class="pill pill-green">Approved</span></td></tr>
               </tbody>
             </table>
@@ -54,9 +56,9 @@
               <h2>S-005 · CloudHost Asia Sdn Bhd</h2>
               <p class="meta">Registration no. 202301045678 · Ravi Kumar · ravi@cloudhostasia.my</p>
             </div>
-            <span class="pill pill-amber">Pending review</span>
+            <span class="if-normal"><span class="pill pill-amber">Pending review</span></span><span class="if-rejected"><span class="pill pill-red">Rejected</span></span>
           </div>
-          <h3>Documents</h3>
+          <h3 id="documents">Documents</h3>
           <ul class="doc-list">
             <li><span>SSM certificate.pdf</span><a href="#doc-ssm">View</a></li>
             <li><span>Bank letter.pdf</span><a href="#doc-bank">View</a></li>
@@ -65,7 +67,7 @@
           <h3>Service agreement · 1 Jun 2027 – 31 May 2028</h3>
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th>Service</th><th class="num">Agreed rate</th><th>Unit</th></tr></thead>
+              <thead><tr><th scope="col">Service</th><th scope="col" class="num">Agreed rate</th><th scope="col">Unit</th></tr></thead>
               <tbody>
                 <tr><td>Cloud server</td><td class="num">RM1,200</td><td>per server per month</td></tr>
                 <tr><td>Backup storage</td><td class="num">RM150</td><td>per TB per month</td></tr>
@@ -80,14 +82,14 @@
       </div>
       <div class="modal" id="doc-ssm" role="dialog" aria-label="SSM certificate">
         <div class="modal-box">
-          <div class="card-head" style="margin-bottom:0"><h2>SSM certificate.pdf</h2><a href="#">Close</a></div>
+          <div class="card-head mb-0"><h2>SSM certificate.pdf</h2><a href="#documents">Close</a></div>
           <div class="doc-preview">Preview of the uploaded PDF</div>
           <p class="meta">Uploaded by Ravi Kumar on 28 May 2027 · 1 page</p>
         </div>
       </div>
       <div class="modal" id="doc-bank" role="dialog" aria-label="Bank letter">
         <div class="modal-box">
-          <div class="card-head" style="margin-bottom:0"><h2>Bank letter.pdf</h2><a href="#">Close</a></div>
+          <div class="card-head mb-0"><h2>Bank letter.pdf</h2><a href="#documents">Close</a></div>
           <div class="doc-preview">Preview of the uploaded PDF</div>
           <p class="meta">Uploaded by Ravi Kumar on 28 May 2027 · 1 page</p>
         </div>
