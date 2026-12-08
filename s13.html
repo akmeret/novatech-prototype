@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluate the change request · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">DL</span>
+      <span>
+        <span class="user-name">Daniel Lim</span>
+        <span class="user-role">Project Manager</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a href="s05.html">Proposals</a>
+      <a href="s10.html">Schedule and team</a>
+      <a class="active" href="s13.html" aria-current="page">Change requests</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="notice" role="status">New change request CR-002 from Seri Travel Sdn Bhd for PR-001</div>
+      <h1>Evaluate the change request</h1>
+      <p class="lead">Estimate the extra effort, cost and time, then send the change to the client.</p>
+      <div class="stack">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head"><h2>CR-002</h2><span class="pill pill-grey">Submitted</span></div>
+            <dl class="dl-stack">
+              <dt>Description</dt><dd>Add a Malay language version of the portal</dd>
+              <dt>Reason</dt><dd>Many of our customers prefer to book in Malay.</dd>
+              <dt>Project</dt><dd>PR-001 Travel booking web portal</dd>
+              <dt>Submitted</dt><dd>13 Aug 2027 by Aina Zulkifli</dd>
+            </dl>
+          </div>
+          <div class="card">
+            <h2>Current milestone dates</h2>
+            <table class="summary-rows">
+              <tr><td>M3 Payments and admin panel</td><td class="num">15 Oct 2027</td></tr>
+              <tr><td>M4 Acceptance (end date)</td><td class="num">15 Nov 2027</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Impact of the change</h2>
+          <div class="form-grid">
+            <div class="field"><label for="effort">Extra effort, days</label><input class="input" id="effort" type="text" value="10"></div>
+            <div class="field"><label for="addcost">Additional cost, RM</label><input class="input" id="addcost" type="text" value="2,000"></div>
+            <div class="field"><label for="impact">Schedule impact, days</label><input class="input" id="impact" type="text" value="10"></div>
+            <div class="field"><label for="newend">New end date</label><input class="input" id="newend" type="text" value="25 Nov 2027"></div>
+            <div class="alert span-2">The extra cost is above RM0, so the client must approve before work starts. Its tasks stay locked until then.</div>
+          </div>
+          <div class="actions"><a class="btn btn-primary" href="s14.html">Send to client for approval</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a project request · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">AZ</span>
+      <span>
+        <span class="user-name">Aina Zulkifli</span>
+        <span class="user-role">Client</span>
+        <span class="user-org">Seri Travel Sdn Bhd</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a href="s04.html">My requests</a>
+      <a class="active" href="s03.html" aria-current="page">New request</a>
+      <a href="s12.html">My project</a>
+      <a href="s15.html">Acceptance</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <h1>Submit a project request</h1>
+      <p class="lead">Describe what you need. Your project manager replies with a proposal.</p>
+      <div class="card">
+        <h2>Project details</h2>
+        <div class="form-grid">
+          <div class="field"><label for="type">Type of solution</label><select id="type"><option selected>Web application</option><option>Mobile app</option><option>Cloud solution</option></select></div>
+          <div class="field"><label for="title">Project title</label><input class="input" id="title" type="text" value="Travel booking web portal"></div>
+          <div class="field span-2"><label for="objectives">Business objectives</label><textarea id="objectives" rows="3">Let customers search and book tours online and pay a deposit, so fewer bookings are handled by phone and email.</textarea></div>
+          <div class="field span-2"><label for="features">Main features</label><textarea id="features" rows="2">Tour search, booking, online deposit, admin panel</textarea></div>
+          <div class="field"><label for="date">Expected completion date</label><input class="input" id="date" type="text" value="30 Nov 2027"></div>
+          <div class="field"><label for="budget">Estimated budget, RM</label><input class="input" id="budget" type="text" value="70,000"><span class="hint">An estimate is enough. The proposal gives the exact cost.</span></div>
+          <div class="field span-2"><label for="other">Other needs</label><input class="input" id="other" type="text" value="Cloud hosting, works on mobile"></div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="s04.html">Submit request</a>
+          <a class="btn btn-secondary" href="s04.html">Cancel</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

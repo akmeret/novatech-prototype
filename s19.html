@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly payment statement · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">RK</span>
+      <span>
+        <span class="user-name">Ravi Kumar</span>
+        <span class="user-role">Supplier</span>
+        <span class="user-org">CloudHost Asia Sdn Bhd</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a class="active" href="s19.html" aria-current="page">Statements</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="done-msg" id="done" role="status"><span class="tick" aria-hidden="true">&#10003;</span><span>Statement downloaded<small>ST-2027-06-005.pdf is saved in your Downloads folder.</small></span></div>
+      <div class="notice" role="status">Your statement for June 2027 is ready</div>
+      <h1>Monthly payment statement</h1>
+      <p class="lead">Check the services and amounts that NovaTech pays you for June 2027.</p>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Statement ST-2027-06-005</h2>
+            <p class="meta">CloudHost Asia Sdn Bhd (S-005) · 1–30 Jun 2027</p>
+          </div>
+          <span class="pill pill-blue">Issued</span>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Service</th><th class="num">Quantity</th><th class="num">Rate</th><th class="num">Amount</th></tr></thead>
+            <tbody>
+              <tr><td>Cloud server</td><td class="num">3 servers</td><td class="num">RM1,200</td><td class="num">RM3,600</td></tr>
+              <tr><td>Backup storage</td><td class="num">2 TB</td><td class="num">RM150</td><td class="num">RM300</td></tr>
+              <tr class="total"><td>Total</td><td></td><td></td><td class="num">RM3,900</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:16px"><strong>Payment by 15 Jul 2027</strong> <span class="info-line">to the bank account in your registration.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="#done">Download statement (PDF)</a></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make the initial payment · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">AZ</span>
+      <span>
+        <span class="user-name">Aina Zulkifli</span>
+        <span class="user-role">Client</span>
+        <span class="user-org">Seri Travel Sdn Bhd</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a class="active" href="s04.html" aria-current="page">My requests</a>
+      <a href="s03.html">New request</a>
+      <a href="s12.html">My project</a>
+      <a href="s15.html">Acceptance</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <h1>Make the initial payment</h1>
+      <p class="lead">Transfer the initial payment to NovaTech, then enter the transfer details.</p>
+      <div class="stack">
+        <div class="card"><ol class="steps" aria-label="Request progress">
+  <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Submitted<span class="sr"> (done)</span></span></li>
+  <li class="done"><span class="dot" aria-hidden="true">&#10003;</span><span class="step-label">Proposal sent<span class="sr"> (done)</span></span></li>
+  <li class="current" aria-current="step"><span class="dot" aria-hidden="true">3</span><span class="step-label">Approved</span></li>
+  <li><span class="dot" aria-hidden="true">4</span><span class="step-label">Paid</span></li>
+  <li><span class="dot" aria-hidden="true">5</span><span class="step-label">Project created</span></li>
+</ol></div>
+        <div class="grid-2">
+          <div class="card">
+            <p class="kicker">Amount due</p>
+            <p class="big-amount">RM19,500</p>
+            <p class="meta">30% of RM65,000 · REQ-002</p>
+            <hr class="divider">
+            <dl class="dl-stack">
+              <dt>Bank</dt><dd>Maybank</dd>
+              <dt>Account name</dt><dd>NovaTech Solutions Sdn Bhd</dd>
+              <dt>Payment reference</dt><dd>REQ-002</dd>
+            </dl>
+          </div>
+          <div class="card">
+            <h2>Transfer details</h2>
+            <div class="form-stack">
+              <div class="field"><label for="ref">Transfer reference</label><input class="input" id="ref" type="text" value="MBB-150727-0098"></div>
+              <div class="field"><label for="tdate">Transfer date</label><input class="input" id="tdate" type="text" value="15 Jul 2027"></div>
+              <div class="field"><label for="paid">Amount paid, RM</label><input class="input" id="paid" type="text" value="19,500"></div>
+              <div class="field"><label for="receipt">Upload receipt</label><input id="receipt" type="file"><span class="hint">PDF, JPG or PNG, up to 5 MB</span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="info-line">Your project starts after our finance officer confirms the transfer.</p>
+          <div class="actions" style="margin-top:16px"><a class="btn btn-primary" href="s08.html">Submit payment details</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

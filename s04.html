@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My requests · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">AZ</span>
+      <span>
+        <span class="user-name">Aina Zulkifli</span>
+        <span class="user-role">Client</span>
+        <span class="user-org">Seri Travel Sdn Bhd</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a class="active" href="s04.html" aria-current="page">My requests</a>
+      <a href="s03.html">New request</a>
+      <a href="s12.html">My project</a>
+      <a href="s15.html">Acceptance</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <h1>My requests</h1>
+      <p class="lead">Follow your project requests from submission to a confirmed project.</p>
+      <div class="stack">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>REQ-002 · Travel booking web portal</h2>
+              <p class="meta">Submitted 5 Jul 2027 · Web application · Budget RM70,000</p>
+            </div>
+            <span class="pill pill-grey">Submitted</span>
+          </div>
+          <ol class="steps" aria-label="Request progress">
+  <li class="current" aria-current="step"><span class="dot" aria-hidden="true">1</span><span class="step-label">Submitted</span></li>
+  <li><span class="dot" aria-hidden="true">2</span><span class="step-label">Proposal sent</span></li>
+  <li><span class="dot" aria-hidden="true">3</span><span class="step-label">Approved</span></li>
+  <li><span class="dot" aria-hidden="true">4</span><span class="step-label">Paid</span></li>
+  <li><span class="dot" aria-hidden="true">5</span><span class="step-label">Project created</span></li>
+</ol>
+          <p class="info-line" style="margin-top:16px">Your project manager is preparing the proposal. You will see it here when it is sent.</p>
+        </div>
+        <div class="card">
+          <h2>All requests</h2>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>ID</th><th>Project</th><th>Submitted</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td class="id">REQ-002</td><td>Travel booking web portal</td><td>5 Jul 2027</td><td><span class="pill pill-grey">Submitted</span></td></tr>
+                <tr><td class="id">REQ-001</td><td>Staff training app</td><td>2 Jun 2027</td><td><span class="pill pill-red">Cancelled</span><span class="cell-note">No reply by 30 Jun 2027</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="actions"><a class="btn btn-primary" href="s03.html">New request</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

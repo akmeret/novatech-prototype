@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My tasks · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">NH</span>
+      <span>
+        <span class="user-name">Nurul Huda</span>
+        <span class="user-role">Team Member</span>
+        <span class="user-org">Software Engineer</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a class="active" href="s11.html" aria-current="page">My tasks</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="notice" role="status">You were assigned to PR-001 Travel booking web portal</div>
+      <h1>My tasks</h1>
+      <p class="lead">Update the progress of your tasks each week and report any issues.</p>
+      <div class="stack">
+        <div class="card">
+          <h2>Assigned to me</h2>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Task</th><th>Project</th><th>Due</th><th>Progress</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td><strong>T-010</strong> Build tour search page</td><td>PR-001</td><td>13 Aug 2027</td>
+                    <td><div class="progress-cell"><div class="progress"><span style="width:60%"></span></div><b>60%</b></div></td>
+                    <td><span class="pill pill-blue">In progress</span></td></tr>
+                <tr><td><strong>T-012</strong> Deposit payment page</td><td>PR-001</td><td>24 Sep 2027</td>
+                    <td><div class="progress-cell"><div class="progress"><span style="width:0%"></span></div><b>0%</b></div></td>
+                    <td><span class="pill pill-grey">Not started</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Update T-010 · Build tour search page</h2>
+          <div class="form-grid">
+            <div class="field"><label for="progress">Progress</label><select id="progress"><option>Not started</option><option>In progress</option><option selected>Completed</option></select></div>
+            <div class="field"><label for="hours">Hours this week</label><input class="input" id="hours" type="text" value="12"></div>
+            <div class="field span-2"><label for="issue">Issue</label><textarea id="issue" rows="3">Need the tour price list from the client</textarea><span class="hint">Your project manager sees this with your update.</span></div>
+          </div>
+          <div class="actions"><a class="btn btn-primary" href="s12.html">Save update</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

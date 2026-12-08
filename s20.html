@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client requests by status · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">TW</span>
+      <span>
+        <span class="user-name">Tan Wei Ming</span>
+        <span class="user-role">Management</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a class="active" href="s20.html" aria-current="page">Reports</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="done-msg" id="done" role="status"><span class="tick" aria-hidden="true">&#10003;</span><span>Report exported<small>client-requests-Jul-Sep-2027.pdf is saved in your Downloads folder.</small></span></div>
+      <h1>Client requests by status</h1>
+      <p class="lead">See how many client requests reached each status in the chosen period.</p>
+      <div class="card">
+        <div class="form-grid" style="margin-bottom:20px">
+          <div class="field"><label for="period">Period</label><select id="period"><option>Apr–Jun 2027</option><option selected>Jul–Sep 2027</option></select></div>
+        </div>
+        <p class="stat-line">5 of 14 requests became projects (36%)</p>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Status</th><th class="num">Requests</th><th style="width:55%">Share of all requests</th></tr></thead>
+            <tbody>
+                <tr><td><span class="pill pill-grey">Submitted</span></td><td class="num">3</td><td><div class="bar"><span class="fill-grey" style="width:21%"></span></div></td></tr>
+                <tr><td><span class="pill pill-blue">Proposal sent</span></td><td class="num">2</td><td><div class="bar"><span class="fill-blue" style="width:14%"></span></div></td></tr>
+                <tr><td><span class="pill pill-green">Approved</span></td><td class="num">1</td><td><div class="bar"><span class="fill-green" style="width:7%"></span></div></td></tr>
+                <tr><td><span class="pill pill-green">Project created</span></td><td class="num">5</td><td><div class="bar"><span class="fill-green" style="width:36%"></span></div></td></tr>
+                <tr><td><span class="pill pill-red">Rejected</span></td><td class="num">1</td><td><div class="bar"><span class="fill-red" style="width:7%"></span></div></td></tr>
+                <tr><td><span class="pill pill-red">Cancelled (no reply)</span></td><td class="num">2</td><td><div class="bar"><span class="fill-red" style="width:14%"></span></div></td></tr>
+                <tr class="total"><td>Total</td><td class="num">14</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="actions"><a class="btn btn-primary" href="#done">Export report (PDF)</a></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approve the change · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">AZ</span>
+      <span>
+        <span class="user-name">Aina Zulkifli</span>
+        <span class="user-role">Client</span>
+        <span class="user-org">Seri Travel Sdn Bhd</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a href="s04.html">My requests</a>
+      <a href="s03.html">New request</a>
+      <a class="active" href="s12.html" aria-current="page">My project</a>
+      <a href="s15.html">Acceptance</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="notice" role="status">Your project manager sent change request CR-002 for your approval</div>
+      <h1>Approve the change</h1>
+      <p class="lead">Check the extra cost and the new end date, then approve or reject the change.</p>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>CR-002 · Add a Malay language version</h2>
+            <p class="meta">PR-001 Travel booking web portal · evaluated by Daniel Lim</p>
+          </div>
+          <span class="pill pill-amber">Waiting for client approval</span>
+        </div>
+        <dl class="dl">
+          <dt>Extra cost</dt><dd><strong>+RM2,000</strong></dd>
+          <dt>Extra effort</dt><dd>10 days</dd>
+          <dt>New end date</dt><dd><strong>25 Nov 2027</strong> (was 15 Nov 2027)</dd>
+          <dt>New contract total</dt><dd>RM67,000 (RM65,000 + RM2,000)</dd>
+        </dl>
+        <div class="alert" style="margin-top:20px">Work on this change starts only after you approve it.</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="s15.html">Approve change</a>
+          <a class="btn btn-reject" href="s12.html">Reject change</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

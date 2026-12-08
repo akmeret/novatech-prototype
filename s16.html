@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register as a supplier · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="auth">
+  <div class="auth-col wider">
+    <div class="card">
+      <div class="logo"><span class="logo-mark" aria-hidden="true">N</span><span><strong>NovaTech</strong><small>Project Management</small></span></div>
+      <h1>Register as a supplier</h1>
+      <p class="lead">Send your company details, services and rates. The administrator reviews them first.</p>
+      <div class="form-grid">
+        <div class="field span-2"><label for="company">Company name</label><input class="input" id="company" type="text" value="CloudHost Asia Sdn Bhd"></div>
+        <div class="field"><label for="regno">Registration no.</label><input class="input" id="regno" type="text" value="202301045678"></div>
+        <div class="field"><label for="category">Service category</label><select id="category"><option selected>Cloud hosting</option><option>UI design</option><option>Software testing</option><option>Training</option></select></div>
+        <div class="field span-2">
+          <span class="label">Services and rates</span>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Service</th><th class="num">Rate, RM</th><th>Unit</th></tr></thead>
+              <tbody>
+                <tr><td>Cloud server</td><td class="num">1,200</td><td>per server per month</td></tr>
+                <tr><td>Backup storage</td><td class="num">150</td><td>per TB per month</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="field"><label for="contact">Contact person</label><input class="input" id="contact" type="text" value="Ravi Kumar"></div>
+        <div class="field"><label for="semail">Email</label><input class="input" id="semail" type="email" value="ravi@cloudhostasia.my"></div>
+        <div class="field"><label for="ssm">SSM certificate</label><input id="ssm" type="file"></div>
+        <div class="field"><label for="bank">Bank letter</label><input id="bank" type="file"></div>
+      </div>
+      <div class="actions"><a class="btn btn-primary btn-block" href="s17.html">Submit registration</a></div>
+      <div class="auth-links"><p>Already registered? <a href="index.html">Log in</a></p></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

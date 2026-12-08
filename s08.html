@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record client payments · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">KR</span>
+      <span>
+        <span class="user-name">Kavitha Raj</span>
+        <span class="user-role">Finance Officer</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a class="active" href="s08.html" aria-current="page">Client payments</a>
+      <a href="s18.html">Supplier payments</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="notice" role="status">Seri Travel Sdn Bhd sent transfer details for REQ-002</div>
+      <h1>Record client payments</h1>
+      <p class="lead">Check each transfer against the bank statement, then confirm it.</p>
+      <div class="stack">
+        <div class="card">
+          <h2>Client payments</h2>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Client</th><th>Payment</th><th>Received</th><th>Reference</th><th class="num">Amount</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>Seri Travel Sdn Bhd</td><td>REQ-002 initial payment</td><td class="nowrap">15 Jul 2027</td><td class="nowrap">MBB-150727-0098</td><td class="num">RM19,500</td><td><span class="pill pill-amber">Waiting for check</span></td></tr>
+                <tr><td>Harmoni Dental Clinic</td><td>Balance on acceptance</td><td class="nowrap">2 Jul 2027</td><td class="nowrap">CIMB-020727-0215</td><td class="num">RM8,400</td><td><span class="pill pill-green">Paid</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Check transfer MBB-150727-0098</h2>
+          <dl class="dl">
+            <dt>Client</dt><dd>Seri Travel Sdn Bhd (Aina Zulkifli)</dd>
+            <dt>Request</dt><dd>REQ-002 · Travel booking web portal</dd>
+            <dt>Amount due</dt><dd>RM19,500</dd>
+            <dt>Amount paid</dt><dd>RM19,500</dd>
+            <dt>Transfer date</dt><dd>15 Jul 2027</dd>
+            <dt>Receipt</dt><dd>receipt-MBB-150727-0098.pdf</dd>
+          </dl>
+          <hr class="divider">
+          <label class="check"><input type="checkbox" checked> <span>Amount and reference match the bank statement</span></label>
+          <p class="info-line" style="margin-top:12px">Confirming creates project PR-001.</p>
+          <div class="actions"><a class="btn btn-primary" href="s09.html">Confirm transfer and create project</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

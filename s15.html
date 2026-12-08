@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accept the project and give feedback · NovaTech PMS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">NovaTech</span>
+      <span class="brand-sub">Project Management</span>
+    </div>
+    <div class="user">
+      <span class="avatar" aria-hidden="true">AZ</span>
+      <span>
+        <span class="user-name">Aina Zulkifli</span>
+        <span class="user-role">Client</span>
+        <span class="user-org">Seri Travel Sdn Bhd</span>
+      </span>
+    </div>
+    <nav class="menu" aria-label="Main menu">
+      <a href="s04.html">My requests</a>
+      <a href="s03.html">New request</a>
+      <a href="s12.html">My project</a>
+      <a class="active" href="s15.html" aria-current="page">Acceptance</a>
+    </nav>
+    <a class="switch" href="index.html">Switch role</a>
+  </aside>
+  <main class="main">
+    <div class="content">
+      <div class="done-msg" id="done" role="status"><span class="tick" aria-hidden="true">&#10003;</span><span>Thank you, PR-001 is accepted<small>Your feedback was sent to the NovaTech project team.</small></span></div>
+      <div class="notice" role="status">PR-001 is ready for acceptance</div>
+      <h1>Accept the project and give feedback</h1>
+      <p class="lead">Check the completed work and the payment summary, then accept the project.</p>
+      <div class="stack">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Completion record</h2>
+              <p class="meta">PR-001 Travel booking web portal · delivered 25 Nov 2027 · Daniel Lim</p>
+            </div>
+          </div>
+          <ul class="ticks">
+            <li>Tour search</li>
+            <li>Booking</li>
+            <li>Online deposit payment</li>
+            <li>Admin panel</li>
+            <li>Cloud hosting set-up</li>
+            <li>Mobile-friendly layout</li>
+            <li>Malay language version (CR-002)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Payment summary</h2>
+          <table class="summary-rows">
+            <tr><td>Contract</td><td class="num">RM65,000</td></tr>
+            <tr><td>Change CR-002</td><td class="num">+RM2,000</td></tr>
+            <tr class="total"><td>Total</td><td class="num">RM67,000</td></tr>
+            <tr><td>Paid (initial payment)</td><td class="num">−RM19,500</td></tr>
+            <tr class="total"><td>Balance due on acceptance</td><td class="num"><span class="pill pill-amber">RM47,500 outstanding</span></td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h2>Acceptance and feedback</h2>
+          <div class="form-stack">
+            <label class="check"><input type="checkbox" checked> <span>I confirm that the deliverables meet the agreed requirements</span></label>
+            <div class="field">
+              <span class="label" id="rating-label">Rating (1 = poor, 5 = excellent)</span>
+              <div class="rating" role="radiogroup" aria-labelledby="rating-label">
+                <input type="radio" name="rating" id="r1"><label for="r1">1</label>
+                <input type="radio" name="rating" id="r2"><label for="r2">2</label>
+                <input type="radio" name="rating" id="r3"><label for="r3">3</label>
+                <input type="radio" name="rating" id="r4"><label for="r4">4</label>
+                <input type="radio" name="rating" id="r5" checked><label for="r5">5</label>
+              </div>
+            </div>
+            <div class="field"><label for="comment">Comment</label><textarea id="comment" rows="3">The portal is easy to use and the team kept us updated every week.</textarea></div>
+          </div>
+          <div class="actions"><a class="btn btn-primary" href="#done">Accept project and send feedback</a></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
