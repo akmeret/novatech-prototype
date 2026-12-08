@@ -415,6 +415,11 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--forest); }
 .reject-msg:target ~ .stack .if-normal { display: none; }
 .reject-msg:target ~ .stack .if-rejected { display: inline-flex; }
 .reject-msg:target ~ .stack p.if-rejected { display: block; }
+
+/* After Approve change the new end date is shown */
+.date-new { display: none; }
+#cr-approved:target ~ .stack .date-old { display: none; }
+#cr-approved:target ~ .stack .date-new { display: inline; }
 .sent-note { margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--green-t); }
 
 /* ---------- Details lists ---------- */
