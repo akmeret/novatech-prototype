@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project progress and messages · NovaTech PMS</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
@@ -19,17 +18,17 @@
       <span class="brand-sub">Project Management</span>
     </div>
     <div class="user">
-      <span class="avatar" aria-hidden="true">AZ</span>
+      <span class="avatar">AZ</span>
       <span>
         <span class="user-name">Aina Zulkifli</span>
         <span class="user-role">Client</span>
         <span class="user-org">Seri Travel Sdn Bhd</span>
       </span>
     </div>
-    <nav class="menu" aria-label="Main menu">
+    <nav class="menu">
       <a href="s04.html">My requests</a>
       <a href="s03.html">New request</a>
-      <a class="active" href="s12.html" aria-current="page">My project</a>
+      <a class="active" href="s12.html">My project</a>
       <a href="s15.html">Acceptance</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
@@ -37,8 +36,8 @@
   </aside>
   <main class="main">
     <div class="content">
-      <div class="reject-msg" id="cr-rejected" role="status"><span class="tick" aria-hidden="true">&#10005;</span><span>You rejected change request CR-002<small>No extra cost is added. PR-001 keeps its scope and its end date, 15 Nov 2027.</small></span></div>
-      <div class="notice" role="status">T-010 Build tour search page was completed</div>
+      <div class="reject-msg" id="cr-rejected"><span class="tick">&#10005;</span><span>You rejected change request CR-002<small>No extra cost is added. PR-001 keeps its scope and its end date, 15 Nov 2027.</small></span></div>
+      <div class="notice">T-010 Build tour search page was completed</div>
       <h1>Project progress and messages</h1>
       <p class="lead">See how PR-001 is going, talk to your project manager and request changes.</p>
       <div class="stack">
@@ -70,8 +69,8 @@
               <div class="msg"><span class="msg-meta">Daniel Lim · 12 Aug</span>The tour search page is ready for your review.</div>
               <div class="msg me"><span class="msg-meta">You · 12 Aug</span>Looks good. Can we also have a Malay version?</div>
             </div>
+            <label class="label" for="newmsg">New message</label>
             <div class="msg-row">
-              <label class="sr" for="newmsg">New message</label>
               <input class="input" id="newmsg" type="text" placeholder="Write a message to Daniel">
               <a class="btn btn-secondary" href="#msg-sent">Send</a>
             </div>

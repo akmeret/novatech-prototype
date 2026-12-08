@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Create the schedule and assign staff · NovaTech PMS</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4D3B'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
@@ -19,15 +18,15 @@
       <span class="brand-sub">Project Management</span>
     </div>
     <div class="user">
-      <span class="avatar" aria-hidden="true">DL</span>
+      <span class="avatar">DL</span>
       <span>
         <span class="user-name">Daniel Lim</span>
         <span class="user-role">Project Manager</span>
       </span>
     </div>
-    <nav class="menu" aria-label="Main menu">
+    <nav class="menu">
       <a href="s05.html">Proposals</a>
-      <a class="active" href="s10.html" aria-current="page">Schedule and team</a>
+      <a class="active" href="s10.html">Schedule and team</a>
       <a href="s13.html">Change requests</a>
     </nav>
     <a class="switch" href="index.html">Switch role</a>
@@ -35,7 +34,7 @@
   </aside>
   <main class="main">
     <div class="content">
-      <div class="notice" role="status">Project PR-001 was created after the initial payment</div>
+      <div class="notice">Project PR-001 was created after the initial payment</div>
       <h1>Create the schedule and assign staff</h1>
       <p class="lead">Set the milestones and tasks for PR-001, then assign people with the right skills.</p>
       <div class="stack">
@@ -73,24 +72,24 @@
         <div class="card">
           <h2>Available staff with the right skills</h2>
           <div class="person-row">
-            <span class="avatar" aria-hidden="true">NH</span>
+            <span class="avatar">NH</span>
             <div class="person-main"><strong>Nurul Huda</strong><span>HTML, React</span></div>
             <span class="pill pill-green">Available</span>
             <input class="toggle" type="checkbox" id="assign-nh" checked>
             <label class="btn btn-secondary" for="assign-nh"><span class="off">Assign</span><span class="on">Assigned to T-010</span></label>
           </div>
           <div class="person-row">
-            <span class="avatar" aria-hidden="true">AH</span>
+            <span class="avatar">AH</span>
             <div class="person-main"><strong>Arif Hassan</strong><span>Node.js, APIs</span></div>
             <span class="pill pill-green">Available</span>
             <input class="toggle" type="checkbox" id="assign-ah" checked>
             <label class="btn btn-secondary" for="assign-ah"><span class="off">Assign</span><span class="on">Assigned to T-011</span></label>
           </div>
           <div class="person-row">
-            <span class="avatar" aria-hidden="true">MT</span>
+            <span class="avatar">MT</span>
             <div class="person-main"><strong>Mei Ling Tan</strong><span>UI testing</span></div>
             <span class="pill pill-amber">Busy until 9 Aug</span>
-            <span class="btn btn-secondary is-disabled" aria-disabled="true">Assign</span>
+            <button type="button" class="btn btn-secondary" disabled>Assign</button>
           </div>
         </div>
         <div class="actions mt-4"><a class="btn btn-primary" href="s11.html">Save schedule and team</a></div>
